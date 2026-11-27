@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081411">
+  <meta name="description" content="一棵在雪夜里缓缓旋转、点着暖金灯串的圣诞树。">
+  <title>圣诞夜微光 · Christmas After Dark</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./tree.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <section class="greeting" aria-labelledby="title">
+      <div class="edition"><span aria-hidden="true">✦</span> 冬日贺卡</div>
+      <h1 id="title" lang="en">Christmas<br><em>After Dark.</em></h1>
+      <p class="message">愿这个冬天，有雪可看，有灯可等。</p>
+      <div class="controls" role="group" aria-label="场景控制">
+        <button id="spin" type="button" aria-pressed="true" disabled><span aria-hidden="true">↻</span> 旋转</button>
+        <button id="lights" type="button" aria-pressed="true" disabled><span aria-hidden="true">✧</span> 灯光</button>
+        <button id="snow" type="button" aria-pressed="true" disabled><span aria-hidden="true">❄</span> 飘雪</button>
+      </div>
+    </section>
+    <figure class="scene">
+      <div class="orbit" aria-hidden="true"></div>
+      <canvas id="tree" role="img" aria-label="雪夜中，一棵缀满金色灯串和红色玻璃球的立体圣诞树。">雪夜里点着暖金灯串的圣诞树</canvas>
+      <noscript><p class="fallback">启用 JavaScript 即可欣赏圣诞树。</p></noscript>
+    </figure>
+    <footer><span class="footer-line"></span><span lang="en">MERRY CHRISTMAS</span><span class="footer-line"></span></footer>
+  </main>
+</body>
+</html>
